@@ -1,0 +1,387 @@
+{
+  "menuItems": [
+    {
+      "id": "MI001",
+      "name": "Classic Cheeseburger",
+      "category": "Burger",
+      "price": 8.99,
+      "cost": 3.50,
+      "isAvailable": true,
+      "prepTimeMinutes": 5
+    },
+    {
+      "id": "MI002",
+      "name": "Spicy Chicken Shawarma Wrap",
+      "category": "Shawarma",
+      "price": 10.50,
+      "cost": 4.20,
+      "isAvailable": true,
+      "prepTimeMinutes": 7
+    },
+    {
+      "id": "MI003",
+      "name": "Pepperoni Pizza (Slice)",
+      "category": "Pizza",
+      "price": 4.50,
+      "cost": 1.50,
+      "isAvailable": true,
+      "prepTimeMinutes": 2
+    },
+    {
+      "id": "MI004",
+      "name": "Large Fries",
+      "category": "Side",
+      "price": 3.99,
+      "cost": 1.00,
+      "isAvailable": true,
+      "prepTimeMinutes": 3
+    },
+    {
+      "id": "MI005",
+      "name": "Cold Soda (16oz)",
+      "category": "Cold Drinks",
+      "price": 1.99,
+      "cost": 0.50,
+      "isAvailable": true,
+      "prepTimeMinutes": 1
+    },
+    {
+      "id": "MI006",
+      "name": "Milkshake (Chocolate)",
+      "category": "Cold Drinks",
+      "price": 5.99,
+      "cost": 2.00,
+      "isAvailable": true,
+      "prepTimeMinutes": 4
+    },
+    {
+      "id": "MI007",
+      "name": "Double Patty Burger",
+      "category": "Burger",
+      "price": 12.50,
+      "cost": 5.00,
+      "isAvailable": true,
+      "prepTimeMinutes": 6
+    },
+    {
+      "id": "MI008",
+      "name": "Garden Veggie Pizza (Slice)",
+      "category": "Pizza",
+      "price": 3.99,
+      "cost": 1.20,
+      "isAvailable": true,
+      "prepTimeMinutes": 2
+    }
+  ],
+  "inventory": [
+    {
+      "id": "PROD001",
+      "name": "Beef Patties (Frozen, 100ct)",
+      "sku": "BEEF-PAT-100",
+      "category": "Proteins",
+      "unitCost": 1.50,
+      "stock": 150,
+      "reorderLevel": 50,
+      "supplier": "MeatCo",
+      "lastUpdated": "2024-11-20T10:00:00Z"
+    },
+    {
+      "id": "PROD002",
+      "name": "Burger Buns (50 Pack)",
+      "sku": "BUN-SES-50",
+      "category": "Bakery",
+      "unitCost": 0.20,
+      "stock": 75,
+      "reorderLevel": 20,
+      "supplier": "Local Bakehouse",
+      "lastUpdated": "2024-11-21T12:30:00Z"
+    },
+    {
+      "id": "PROD003",
+      "name": "Fresh Lettuce (Case)",
+      "sku": "LET-FRESH",
+      "category": "Produce",
+      "unitCost": 5.00,
+      "stock": 3,
+      "reorderLevel": 10,
+      "supplier": "Farm Fresh Co.",
+      "lastUpdated": "2024-11-22T08:15:00Z"
+    },
+    {
+      "id": "PROD004",
+      "name": "16oz Soda Cups & Lids (500ct)",
+      "sku": "CUP-16OZ",
+      "category": "Supplies",
+      "unitCost": 0.05,
+      "stock": 200,
+      "reorderLevel": 100,
+      "supplier": "Supply Depot",
+      "lastUpdated": "2024-11-19T14:00:00Z"
+    },
+    {
+      "id": "PROD005",
+      "name": "Frying Oil (20L Drum)",
+      "sku": "OIL-FRY-20L",
+      "category": "Fats",
+      "unitCost": 45.00,
+      "stock": 4,
+      "reorderLevel": 2,
+      "supplier": "Oil Exporters",
+      "lastUpdated": "2024-11-20T16:45:00Z"
+    },
+    {
+      "id": "PROD006",
+      "name": "Chicken Thighs (Frozen, 5kg)",
+      "sku": "CHX-THIGH-5K",
+      "category": "Proteins",
+      "unitCost": 20.00,
+      "stock": 60,
+      "reorderLevel": 25,
+      "supplier": "Poultry Perfect",
+      "lastUpdated": "2024-11-23T09:00:00Z"
+    }
+  ],
+  "customers": [
+    { "id": "CUST001", "name": "Alice Johnson", "email": "alice@example.com", "phone": "555-123-0001", "loyaltyPoints": 450, "totalSpent": 156.98, "dateJoined": "2024-08-15" },
+    { "id": "CUST002", "name": "Bob Smith", "email": "bob@example.com", "phone": "555-123-0002", "loyaltyPoints": 120, "totalSpent": 45.00, "dateJoined": "2024-10-01" },
+    { "id": "CUST003", "name": "Charlie Davis", "email": "charlie@example.com", "phone": "555-123-0003", "loyaltyPoints": 800, "totalSpent": 310.55, "dateJoined": "2024-07-22" },
+    { "id": "CUST004", "name": "Dana Scully", "email": "dana@xfiles.com", "phone": "555-555-1993", "loyaltyPoints": 100, "totalSpent": 30.00, "dateJoined": "2024-11-01" },
+    { "id": "CUST005", "name": "Fox Mulder", "email": "fox@xfiles.com", "phone": "555-555-1994", "loyaltyPoints": 650, "totalSpent": 210.40, "dateJoined": "2024-09-10" },
+    { "id": "CUST006", "name": "Olivia Benson", "email": "olivia@svu.org", "phone": "555-444-1000", "loyaltyPoints": 30, "totalSpent": 15.99, "dateJoined": "2024-11-25" },
+    { "id": "CUST007", "name": "Elliot Stabler", "email": "elliot@svu.org", "phone": "555-444-1001", "loyaltyPoints": 500, "totalSpent": 180.20, "dateJoined": "2024-08-01" },
+    { "id": "CUST008", "name": "Jane Doe", "email": "jane@unknown.com", "phone": "555-000-0000", "loyaltyPoints": 0, "totalSpent": 5.00, "dateJoined": "2024-12-01" },
+    { "id": "CUST009", "name": "John Smithers", "email": "john@corp.com", "phone": "555-111-2222", "loyaltyPoints": 10, "totalSpent": 9.99, "dateJoined": "2024-11-30" },
+    { "id": "CUST010", "name": "Maria Garcia", "email": "maria@global.net", "phone": "555-333-4444", "loyaltyPoints": 900, "totalSpent": 450.75, "dateJoined": "2024-06-05" }
+  ],
+  "orders": [
+    {
+      "id": "ORD001",
+      "date": "2024-11-27T11:30:00Z",
+      "customerId": "CUST001",
+      "totalAmount": 26.47,
+      "status": "COMPLETED",
+      "paymentMethod": "Credit Card",
+      "items": [
+        {"menuItemId": "MI001", "name": "Classic Cheeseburger", "price": 8.99, "quantity": 2},
+        {"menuItemId": "MI004", "name": "Large Fries", "price": 3.99, "quantity": 1},
+        {"menuItemId": "MI005", "name": "Cold Soda (16oz)", "price": 1.99, "quantity": 2}
+      ]
+    },
+    {
+      "id": "ORD002",
+      "date": "2024-11-27T14:45:00Z",
+      "customerId": "CUST003",
+      "totalAmount": 10.50,
+      "status": "COMPLETED",
+      "paymentMethod": "Cash",
+      "items": [
+        {"menuItemId": "MI002", "name": "Spicy Chicken Shawarma Wrap", "price": 10.50, "quantity": 1}
+      ]
+    },
+    {
+      "id": "ORD003",
+      "date": "2024-11-28T09:10:00Z",
+      "customerId": null,
+      "totalAmount": 17.50,
+      "status": "PENDING",
+      "paymentMethod": "Mobile Wallet",
+      "items": [
+        {"menuItemId": "MI007", "name": "Double Patty Burger", "price": 12.50, "quantity": 1},
+        {"menuItemId": "MI005", "name": "Cold Soda (16oz)", "price": 1.99, "quantity": 1},
+        {"menuItemId": "MI003", "name": "Pepperoni Pizza (Slice)", "price": 4.50, "quantity": 1}
+      ]
+    },
+    {
+      "id": "ORD004",
+      "date": "2024-11-28T12:05:00Z",
+      "customerId": "CUST004",
+      "totalAmount": 5.99,
+      "status": "PREPARING",
+      "paymentMethod": "Credit Card",
+      "items": [
+        {"menuItemId": "MI006", "name": "Milkshake (Chocolate)", "price": 5.99, "quantity": 1}
+      ]
+    },
+    {
+      "id": "ORD005",
+      "date": "2024-11-28T13:30:00Z",
+      "customerId": "CUST005",
+      "totalAmount": 16.98,
+      "status": "READY",
+      "paymentMethod": "Loyalty Points",
+      "items": [
+        {"menuItemId": "MI001", "name": "Classic Cheeseburger", "price": 8.99, "quantity": 1},
+        {"menuItemId": "MI004", "name": "Large Fries", "price": 3.99, "quantity": 2}
+      ]
+    },
+    {
+      "id": "ORD006",
+      "date": "2024-11-29T17:00:00Z",
+      "customerId": "CUST007",
+      "totalAmount": 2.50,
+      "status": "COMPLETED",
+      "paymentMethod": "Cash",
+      "items": [
+        {"menuItemId": "MI003", "name": "Pepperoni Pizza (Slice)", "price": 4.50, "quantity": 1},
+        {"menuItemId": "MI005", "name": "Cold Soda (16oz)", "price": 1.99, "quantity": 1}
+      ]
+    },
+    {
+      "id": "ORD007",
+      "date": "2024-11-29T17:15:00Z",
+      "customerId": null,
+      "totalAmount": 12.98,
+      "status": "PREPARING",
+      "paymentMethod": "Credit Card",
+      "items": [
+        {"menuItemId": "MI002", "name": "Spicy Chicken Shawarma Wrap", "price": 10.50, "quantity": 1},
+        {"menuItemId": "MI008", "name": "Garden Veggie Pizza (Slice)", "price": 3.99, "quantity": 1}
+      ]
+    },
+    {
+      "id": "ORD008",
+      "date": "2024-11-30T10:00:00Z",
+      "customerId": "CUST010",
+      "totalAmount": 30.50,
+      "status": "PENDING",
+      "paymentMethod": "Credit Card",
+      "items": [
+        {"menuItemId": "MI007", "name": "Double Patty Burger", "price": 12.50, "quantity": 2},
+        {"menuItemId": "MI004", "name": "Large Fries", "price": 3.99, "quantity": 1}
+      ]
+    }
+  ],
+  "orderStatuses": [
+    {"key": "PENDING", "label": "New/Pending", "color": "red"},
+    {"key": "PREPARING", "label": "Preparing", "color": "amber"},
+    {"key": "READY", "label": "Ready/Dispatch", "color": "blue"},
+    {"key": "COMPLETED", "label": "Completed", "color": "green"}
+  ],
+  "paymentOptions": [
+    {"key": "Cash", "label": "Cash", "icon": "fa-money-bill"},
+    {"key": "Credit Card", "label": "Credit Card", "icon": "fa-credit-card"},
+    {"key": "Mobile Wallet", "label": "Mobile Wallet", "icon": "fa-mobile-alt"},
+    {"key": "Loyalty Points", "label": "Loyalty Points", "icon": "fa-star"}
+  ],
+  "offers": [
+    {
+      "id": "OFF001",
+      "name": "Burger Combo Deal",
+      "type": "Discount",
+      "value": 2.00,
+      "minItems": 3,
+      "description": "Save $2 when you buy a Burger, Fries, and Drink."
+    },
+    {
+      "id": "OFF002",
+      "name": "2-for-1 Milkshakes",
+      "type": "BOGO",
+      "value": 1,
+      "description": "Buy one milkshake, get the second free."
+    },
+    {
+      "id": "OFF003",
+      "name": "Weekend Family Pack",
+      "type": "Fixed Price",
+      "value": 39.99,
+      "description": "Fixed price for 4 Burgers and 4 Fries."
+    },
+    {
+      "id": "OFF004",
+      "name": "Happy Hour 10%",
+      "type": "Percentage",
+      "value": 10,
+      "description": "10% off all orders between 3 PM and 5 PM."
+    },
+    {
+      "id": "OFF005",
+      "name": "Loyalty Double Points",
+      "type": "Points Bonus",
+      "value": 2,
+      "description": "Earn double loyalty points on any Pizza order."
+    }
+  ],
+  "promotions": [
+    {
+      "id": "PROM001",
+      "name": "Winter Menu Launch",
+      "startDate": "2024-12-01",
+      "endDate": "2025-01-31",
+      "targetAudience": "All Customers",
+      "status": "Active"
+    },
+    {
+      "id": "PROM002",
+      "name": "New Customer Welcome",
+      "startDate": "2024-01-01",
+      "endDate": "2025-12-31",
+      "targetAudience": "New Signups",
+      "status": "Active"
+    },
+    {
+      "id": "PROM003",
+      "name": "Holiday Catering Special",
+      "startDate": "2024-12-15",
+      "endDate": "2024-12-30",
+      "targetAudience": "Catering Clients",
+      "status": "Scheduled"
+    },
+    {
+      "id": "PROM004",
+      "name": "Expired Summer Deal",
+      "startDate": "2024-06-01",
+      "endDate": "2024-08-31",
+      "targetAudience": "All Customers",
+      "status": "Inactive"
+    }
+  ],
+  "permissions": [
+    { "id": "P001", "name": "ViewSalesReports", "description": "Access to detailed financial reports." },
+    { "id": "P002", "name": "ManageInventory", "description": "Ability to add, edit, and delete inventory items." },
+    { "id": "P003", "name": "ProcessSales", "description": "Ability to operate the POS terminal and complete transactions." },
+    { "id": "P004", "name": "ChangeSettings", "description": "Ability to modify tax rates and payment gateways." },
+    { "id": "P005", "name": "DispatchOrders", "description": "Ability to change order status to READY/COMPLETED." },
+    { "id": "P006", "name": "ManageStaff", "description": "Ability to add, edit, and assign roles to staff." }
+  ],
+  "roles": [
+    { "id": "R001", "name": "Administrator", "permissions": ["P001", "P002", "P004", "P006"] },
+    { "id": "R002", "name": "Manager", "permissions": ["P001", "P002", "P003", "P005"] },
+    { "id": "R003", "name": "Cashier", "permissions": ["P003"] },
+    { "id": "R004", "name": "Kitchen Staff", "permissions": ["P005"] },
+    { "id": "R005", "name": "Guest", "permissions": [] }
+  ],
+  "staff": [
+    { "id": "STF001", "firstName": "Samantha", "lastName": "Admin", "email": "s.admin@app.com", "roleId": "R001", "status": "Active" },
+    { "id": "STF002", "firstName": "David", "lastName": "Manager", "email": "d.manager@app.com", "roleId": "R002", "status": "Active" },
+    { "id": "STF003", "firstName": "Jessica", "lastName": "Cashier", "email": "j.cashier@app.com", "roleId": "R003", "status": "Active" },
+    { "id": "STF004", "firstName": "Mike", "lastName": "Chef", "email": "m.chef@app.com", "roleId": "R004", "status": "Active" },
+    { "id": "STF005", "firstName": "Chris", "lastName": "Trainee", "email": "c.trainee@app.com", "roleId": "R003", "status": "Active" },
+    { "id": "STF006", "firstName": "Laura", "lastName": "Former", "email": "l.former@app.com", "roleId": "R003", "status": "Inactive" }
+  ],
+  "settings": {
+    "store": {
+        "location": "456 Downtown Plaza, Metropolis, NY 10001",
+        "phone": "(212) 555-BURG",
+        "operatingHours": "Mon-Sun: 11am - 10pm"
+    },
+    "payment": {
+        "stripeApiKey": "sk_test_123_METROPOLIS...",
+        "paypalClientId": "AZX-456_FOODAPP..."
+    },
+    "printer": {
+        "kitchenPrinterIP": "192.168.1.101",
+        "receiptPrinterIP": "192.168.1.102",
+        "labelPrinterIP": "192.168.1.103"
+    },
+    "taxes": {
+        "localSalesTax": 8.875,
+        "taxId": "NY-METRO-TAX-8875"
+    }
+  },
+  "dashboardReports": {
+    "salesToday": 2154.50,
+    "totalOrders": 85,
+    "inventoryAlerts": 4,
+    "averageOrderValue": 25.35
+  }
+}
